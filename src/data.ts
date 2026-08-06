@@ -27,7 +27,9 @@ export const SERVICES_DATA: ServiceDetail[] = [
       '/images/drilling_3.jpg',
       '/images/drilling_4.jpg',
       '/images/drilling_5.jpg',
-      '/images/drilling_6.jpg'
+      '/images/drilling_6.jpg',
+      '/images/drilling_7.jpg',
+      '/images/drilling_8.jpg'
     ],
 
   },
@@ -153,7 +155,9 @@ export const SERVICES_DATA: ServiceDetail[] = [
       '/images/pumpH/ph3.png',
       '/images/pumpH/ph4.png',
       '/images/pumpH/ph5.png',
-      '/images/pumpH/ph6.png'
+      '/images/pumpH/ph6.png',
+      '/images/pumpH/ph7.png',
+      '/images/pumpH/ph8.png'
     ],
   },
   {
