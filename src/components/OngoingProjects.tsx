@@ -46,52 +46,15 @@ export interface OngoingProject {
 }
 
 export const ONGOING_PROJECTS_DATA: OngoingProject[] = [
+  
   {
     id: 'op1',
-    title: 'Construction of a Deep Water Well in Capijana Village',
-    client: 'Capijana Village',
-    location: 'San Rafael, Bulacan',
-    category: 'drilling',
-    categories: ['drilling', 'installation'],
-    status: 'In Progress (Test Pumping)',
-    progress: 80,
-    startDate: 'June 2026',
-    targetCompletion: 'August 2026',
-    description: 'The project involved the construction of a deep water well in Capijana Village using percussion drilling techniques. Designed to provide a reliable and sustainable source of groundwater, the project supports the communitys long-term water supply needs while ensuring efficient, safe, and high-quality construction standards.',
-    currentPhase: 'Test Pumping',
-    image: '/images/Capijana Village.mp4',
-    gallery: [
-        '/images/Capijana Village.mp4',
-    ],
-    scopeOfWork: [
-      'Mobilization of heavy-duty Percussion drilling rig & support equipment',
-      'Pilot hole drilling', 
-      'Installation of casing pipes',
-      'Well-development using high-pressure surging and continuous multi-stage pumping yield tests',
-      'Installation and Supply of Electro - Mechanical',
-      'Cleaning of Site - Demobilization'
-    ],
-    milestones: [
-      { phase: 'Mobilization & Rig Setup', status: 'completed' },
-      { phase: 'Pilot Hole Completion', status: 'completed' },
-      { phase: 'Casing & Screen Installation', status: 'completed' },
-      { phase: 'Well Development & Yield Testing', status: 'active' },
-      { phase: 'Installation and Supply of Electro-Mechanical', status: 'upcoming' },
-      { phase: 'Cleaning of Site - Demobilization', status: 'upcoming' }
-    ],
-    specs: [
-      { label: 'Equipment Deployed', value: 'Percussion Drilling Rig' },
-      { label: 'Contract Project', value: 'Drilling and Supply of Materials' }
-    ]
-  },
-  {
-    id: 'op2',
     title: 'Construction of Deep Well Drilling for Calumpit Water District',
     client: 'Calumpit Water District',
     location: 'Calumpit, Bulacan',
     category: 'drilling',
     status: 'In Progress (Drilling of Pilot Hole)',
-    progress: 25,
+    progress: 67,
     startDate: 'June - Mid 2026',
     targetCompletion: 'September - Mid 2026',
     description: 'This project involved the construction of a deep water well for Calumpit Water District, utilizing advanced rotary drilling methods to develop a reliable and sustainable groundwater source. Executed in accordance with industry standards, the project enhances water supply capacity while ensuring long-term performance, efficiency, and dependable service for the communities served by the district.',
@@ -111,9 +74,9 @@ export const ONGOING_PROJECTS_DATA: OngoingProject[] = [
     ],
     milestones: [
       { phase: 'Mobilization & Rig Setup', status: 'completed' },
-      { phase: 'Pilot Hole Completion', status: 'active' },
-      { phase: 'Borehole Reaming & Enlargement', status: 'upcoming' },
-      { phase: 'Casing & Screen Installation', status: 'upcoming' },
+      { phase: 'Pilot Hole Completion', status: 'completed' },
+      { phase: 'Borehole Reaming & Enlargement', status: 'completed' },
+      { phase: 'Casing & Screen Installation', status: 'active' },
       { phase: 'Well Development & Yield Testing', status: 'upcoming' },
       { phase: 'Cleaning of Site - Demobilization', status: 'upcoming' },
     ],
@@ -122,40 +85,6 @@ export const ONGOING_PROJECTS_DATA: OngoingProject[] = [
       { label: 'Contract Project', value: 'Drilling' }
     ]
   },
-   {
-    id: 'op3',
-    title: 'Rec: Hybrid Solar Power System Project for a Resort Farm in Gabaldon, Nueva Ecija',
-    client: 'DentoFarm',
-    location: 'Rizal, Nueva Ecija',
-    category: 'maintenance',
-    status: 'In Progress',
-    progress: 1,
-    startDate: '2026',
-    targetCompletion: '2026',
-    description: 'This hybrid solar system integrates solar energy with backup power sources to ensure continuous electricity supply, reduce operational costs, and promote environmentally responsible energy consumption. The project supports the resort farms growing energy demands while contributing to long-term sustainability and energy independence.',
-    currentPhase: '',
-    videoEmbedUrl: 'https://www.youtube.com/embed/0YdGMujEUng?si=dmKZIUJzHc9-CYZH',
-    image: '/images/drilling_1.jpg',
-    gallery: [
-
-    ],
-    scopeOfWork: [
-      'Mobilization of all Materials needed',
-      'Installation',
-      'Testing',
-      'Cleaning of Site - Demobilization'
-    ],
-    milestones: [
-      { phase: 'Mobilization', status: 'upcoming' },
-      { phase: 'Installation', status: 'upcoming' },
-      { phase: 'Testing', status: 'upcoming' },
-      { phase: 'Cleaning of Site - Demobilization', status: 'upcoming' },
-    ],
-    specs: [
-      { label: 'Equipment Deployed', value: 'Man - power' },
-      { label: 'Contract Project', value: 'Hybrid Solar' }
-    ]
-  }
 ];
 
 const getCategoryIcon = (cat: 'drilling' | 'rehabilitation' | 'installation' | 'resistivity' | 'maintenance') => {
@@ -282,7 +211,7 @@ export const OngoingProjects: React.FC<OngoingProjectsProps> = ({ onBackToHome, 
             <Activity className="w-7 h-7 text-emerald-400 animate-pulse shrink-0" />
             <div>
               <span className="text-xs uppercase font-extrabold text-slate-400 block tracking-wider mb-0.5">System Status</span>
-              <span className="text-sm sm:text-base text-white font-black tracking-tight">4 Major Contracts Active</span>
+              <span className="text-sm sm:text-base text-white font-black tracking-tight">1 Major Contracts Active</span>
             </div>
           </div>
         </div>
