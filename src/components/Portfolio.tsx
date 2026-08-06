@@ -49,37 +49,48 @@ const ProjectCard: React.FC<ProjectCardProps> = ({ project, onOpen }) => {
     >
       {/* Card Header Media with hover effect & fit to frame */}
       <div className="relative overflow-hidden aspect-video bg-slate-950" id={`project-img-wrapper-${project.id}`}>
-        {slideImages.map((imgSrc, index) => {
-          const isVideo = imgSrc.toLowerCase().endsWith('.mp4');
-          if (isVideo) {
+        {project.videoEmbedUrl ? (
+          <iframe
+            src={`${project.videoEmbedUrl}${project.videoEmbedUrl.includes('?') ? '&' : '?'}autoplay=1&mute=1&loop=1&playlist=${project.videoEmbedUrl.split('/embed/')[1]?.split('?')[0] || ''}&controls=0`}
+            className="absolute inset-0 w-full h-full object-cover pointer-events-none scale-105"
+            title={project.title}
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            referrerPolicy="strict-origin-when-cross-origin"
+            id={`project-youtube-${project.id}`}
+          />
+        ) : (
+          slideImages.map((imgSrc, index) => {
+            const isVideo = imgSrc.toLowerCase().endsWith('.mp4');
+            if (isVideo) {
+              return (
+                <video
+                  key={imgSrc + index}
+                  src={imgSrc}
+                  autoPlay
+                  muted
+                  loop
+                  playsInline
+                  className={`absolute inset-0 w-full h-full object-cover transition-all duration-500 ease-in-out ${
+                    index === currentIndex ? 'opacity-100 scale-100 z-10' : 'opacity-0 scale-95 z-0'
+                  }`}
+                  id={`project-video-${project.id}-${index}`}
+                />
+              );
+            }
             return (
-              <video
+              <img
                 key={imgSrc + index}
                 src={imgSrc}
-                autoPlay
-                muted
-                loop
-                playsInline
-                className={`absolute inset-0 w-full h-full object-cover transition-all duration-500 ease-in-out ${
+                alt={`${project.title} - Slide ${index + 1}`}
+                className={`absolute inset-0 w-full h-full object-contain transition-all duration-500 ease-in-out ${
                   index === currentIndex ? 'opacity-100 scale-100 z-10' : 'opacity-0 scale-95 z-0'
                 }`}
-                id={`project-video-${project.id}-${index}`}
+                referrerPolicy="no-referrer"
+                id={`project-img-${project.id}-${index}`}
               />
             );
-          }
-          return (
-            <img
-              key={imgSrc + index}
-              src={imgSrc}
-              alt={`${project.title} - Slide ${index + 1}`}
-              className={`absolute inset-0 w-full h-full object-contain transition-all duration-500 ease-in-out ${
-                index === currentIndex ? 'opacity-100 scale-100 z-10' : 'opacity-0 scale-95 z-0'
-              }`}
-              referrerPolicy="no-referrer"
-              id={`project-img-${project.id}-${index}`}
-            />
-          );
-        })}
+          })
+        )}
 
         {/* Shadow Overlay */}
         <div className="absolute inset-0 bg-gradient-to-t from-slate-950/40 via-transparent to-transparent pointer-events-none z-10" />
@@ -277,39 +288,50 @@ const ProjectLightbox: React.FC<ProjectLightboxProps> = ({ project, onClose }) =
           <div className="lg:col-span-7 bg-slate-950 flex flex-col justify-between relative p-4 min-h-[300px] sm:min-h-[450px]">
             {/* Main Image Slider Area */}
             <div className="relative flex-grow flex items-center justify-center overflow-hidden rounded-2xl aspect-video sm:aspect-[4/3] lg:aspect-auto h-full">
-              {slideImages.map((imgSrc, index) => {
-                const isVideo = imgSrc.toLowerCase().endsWith('.mp4');
-                if (isVideo) {
+              {project.videoEmbedUrl && currentIndex === 0 ? (
+                <iframe
+                  src={`${project.videoEmbedUrl}${project.videoEmbedUrl.includes('?') ? '&' : '?'}autoplay=1&mute=1&controls=1`}
+                  className="w-full h-full object-cover rounded-xl"
+                  title={project.title}
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  referrerPolicy="strict-origin-when-cross-origin"
+                  id={`lightbox-youtube-${project.id}`}
+                />
+              ) : (
+                slideImages.map((imgSrc, index) => {
+                  const isVideo = imgSrc.toLowerCase().endsWith('.mp4');
+                  if (isVideo) {
+                    return (
+                      <motion.video
+                        key={imgSrc + index}
+                        src={imgSrc}
+                        autoPlay
+                        muted
+                        loop
+                        playsInline
+                        controls
+                        initial={{ opacity: 0, scale: 0.98 }}
+                        animate={{ opacity: index === currentIndex ? 1 : 0, scale: index === currentIndex ? 1 : 0.98 }}
+                        transition={{ duration: 0.3 }}
+                        className="absolute max-w-full max-h-full object-contain rounded-xl"
+                        style={{ pointerEvents: index === currentIndex ? 'auto' : 'none' }}
+                      />
+                    );
+                  }
                   return (
-                    <motion.video
+                    <motion.img
                       key={imgSrc + index}
                       src={imgSrc}
-                      autoPlay
-                      muted
-                      loop
-                      playsInline
-                      controls
+                      alt={`${project.title} - Larger View ${index + 1}`}
                       initial={{ opacity: 0, scale: 0.98 }}
                       animate={{ opacity: index === currentIndex ? 1 : 0, scale: index === currentIndex ? 1 : 0.98 }}
                       transition={{ duration: 0.3 }}
                       className="absolute max-w-full max-h-full object-contain rounded-xl"
-                      style={{ pointerEvents: index === currentIndex ? 'auto' : 'none' }}
+                      referrerPolicy="no-referrer"
                     />
                   );
-                }
-                return (
-                  <motion.img
-                    key={imgSrc + index}
-                    src={imgSrc}
-                    alt={`${project.title} - Larger View ${index + 1}`}
-                    initial={{ opacity: 0, scale: 0.98 }}
-                    animate={{ opacity: index === currentIndex ? 1 : 0, scale: index === currentIndex ? 1 : 0.98 }}
-                    transition={{ duration: 0.3 }}
-                    className="absolute max-w-full max-h-full object-contain rounded-xl"
-                    referrerPolicy="no-referrer"
-                  />
-                );
-              })}
+                })
+              )}
 
               {/* Slider controls inside Lightbox */}
               {slideImages.length > 1 && (

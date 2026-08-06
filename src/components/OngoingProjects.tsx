@@ -48,49 +48,6 @@ export interface OngoingProject {
 export const ONGOING_PROJECTS_DATA: OngoingProject[] = [
   {
     id: 'op1',
-    title: 'Deep Well Drilling & Structural Pump House Construction',
-    client: 'San Fernando Water District',
-    location: 'San Nicolas, San Fernando, Pampanga',
-    category: 'drilling',
-    categories: ['drilling', 'installation'],
-    status: 'In Progress (Re-touching of Paint)',
-    progress: 98,
-    startDate: 'March 2026',
-    targetCompletion: 'July 2026',
-    description: 'This project involved the rotary drilling and construction of a deep water well designed to provide a reliable and sustainable water source for the community of San Nicolas, San Fernando, Pampanga. Executed with precision engineering and industry-standard drilling techniques, the project enhances access to clean groundwater while supporting the areas long-term water infrastructure needs.',
-    currentPhase: 'Re-touching of paint',
-    videoEmbedUrl: 'https://www.youtube.com/embed/N5gqsZYcHqU?si=Q9svEi39yxmZHTRl',
-    image: '/images/drilling_1.jpg',
-    gallery: [
-
-    ],
-    scopeOfWork: [
-      'Mobilization of heavy-duty crawler-rotary drilling rig & support equipment',
-      'Pilot hole drilling with bentonite-polymer mud circulation',
-      'Geophysical logging and electric correlation to determine target aquifer strata',
-      'Borehole reaming & enlargement',
-      'Installation of casing pipes',
-      'Well-development using high-pressure surging and continuous multi-stage pumping yield tests',
-      'Construction of complete reinforced concrete pump housing with state-of-the-art VFD controls',
-      'Cleaning of Site - Demobilization'
-    ],
-    milestones: [
-      { phase: 'Mobilization & Rig Setup', status: 'completed' },
-      { phase: 'Pilot Hole Completion', status: 'completed' },
-      { phase: 'Borehole Reaming & Enlargement', status: 'completed' },
-      { phase: 'Casing & Screen Installation', status: 'completed' },
-      { phase: 'Well Development & Yield Testing', status: 'completed' },
-      { phase: 'Construction of Pump House with VFD controls', status: 'completed' },
-      { phase: 'Cleaning of Site - Demobilization', status: 'completed' },
-      { phase: 'Re-touching of Paint', status: 'active' }
-    ],
-    specs: [
-      { label: 'Equipment Deployed', value: 'Crawler - Rotary Drilling Rig' },
-      { label: 'Contract Project', value: 'Design and Build' }
-    ]
-  },
-  {
-    id: 'op2',
     title: 'Construction of a Deep Water Well in Capijana Village',
     client: 'Capijana Village',
     location: 'San Rafael, Bulacan',
@@ -128,7 +85,7 @@ export const ONGOING_PROJECTS_DATA: OngoingProject[] = [
     ]
   },
   {
-    id: 'op3',
+    id: 'op2',
     title: 'Construction of Deep Well Drilling for Calumpit Water District',
     client: 'Calumpit Water District',
     location: 'Calumpit, Bulacan',
@@ -166,7 +123,7 @@ export const ONGOING_PROJECTS_DATA: OngoingProject[] = [
     ]
   },
    {
-    id: 'op4',
+    id: 'op3',
     title: 'Rec: Hybrid Solar Power System Project for a Resort Farm in Gabaldon, Nueva Ecija',
     client: 'DentoFarm',
     location: 'Rizal, Nueva Ecija',

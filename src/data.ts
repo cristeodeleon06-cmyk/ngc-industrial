@@ -246,8 +246,47 @@ export const SERVICES_DATA: ServiceDetail[] = [
 ];
 
 export const PROJECTS_DATA: Project[] = [
-  {
+   {
     id: 'p1',
+    title: 'Construction of Deep Well and Pump House with Supply of all Materials - Electro.Mech - Controllers - GenSet',
+    category: ['supply', 'drilling'],
+    description: 'Successfully delivered a complete Deep Well Drilling Project in San Fernando Water District, including the supply of high-quality materials and the construction of a fully equipped pump house.',
+    location: 'San Fernando, Pampanga',
+    client: 'SFWD',
+    completionDate: '2026',
+    
+    image: '',
+    videoEmbedUrl: 'https://www.youtube.com/embed/N5gqsZYcHqU?si=Q9svEi39yxmZHTRl',
+    images: [
+      
+    ],
+    highlights: [
+      'Penetrated hard formation with rotary rig',
+      'Completion of pump house with high-quality architectural finishes',
+      'Supply all materials on time - GenSet, Electro-Mech, Controller, Pipes',
+      'Following the successful completion of the project, the facility was officially blessed and inaugurated in the presence of the Mayor of San Fernando, together with the management and representatives of the Water District. The ceremony marked the projects successful turnover and the beginning of its service in providing a reliable and sustainable water supply to the community.'
+    ]
+  },
+  {
+    id: 'p2',
+    title: 'Deep Well Drilling, Supply of ALL Materials & Construction of Pump house',
+    category: ['supply', 'drilling'],
+    description: 'Successfully Completed Deep Well Drilling Projects in New CLark City, Supply of materials and Construction of Pump House.',
+    location: 'New Clark City, Tarlac',
+    client: 'BCDA - Maynilad',
+    completionDate: '2024',
+    image: '/images/portfolio_images/ncc.mp4',
+    images: [
+      '/images/portfolio_images/ncc.mp4'
+    ],
+    highlights: [
+      'Penetrated hard formation with rotary rig',
+      'Completion of pump house with high-quality architectural finishes',
+      'Supply all materials on time - GenSet, Electro-Mech, Controller, Pipes'
+    ]
+  },
+  {
+    id: 'p3',
     title: 'Deep Well Drilling, Electro-Mechanical Supply & Construction of Pump house and Filtration',
     category: ['supply', 'drilling'],
     description: 'Successfully Completed 10 Deep Well Drilling Projects Across Central Luzon, Supply of materials and Construction of Pump House & Filtration',
@@ -272,7 +311,7 @@ export const PROJECTS_DATA: Project[] = [
     ]
   },
   {
-    id: 'p2',
+    id: 'p4',
     title: 'Downhole Camera Logging of Six (6) Deep Wells at the Refinery',
     category: 'maintenance',
     description: 'Performed downhole camera logging of six (6) deep wells to inspect internal well conditions, identify structural defects, and support accurate rehabilitation planning.',
@@ -294,7 +333,7 @@ export const PROJECTS_DATA: Project[] = [
     ]
   },
   {
-    id: 'p3',
+    id: 'p5',
     title: 'Repair and Servicing of Four (4) Booster Pumps',
     category: 'servicing',
     description: 'Disconnection, removal, and repair of Wilo pump, ensuring full restoration to optimal operational condition.',
@@ -314,7 +353,7 @@ export const PROJECTS_DATA: Project[] = [
     ]
   },
   {
-    id: 'p4',
+    id: 'p6',
     title: 'Deep Well Extraction for Wind Farm Construction Project',
     category: 'supply',
     description: 'Supplied of electro mechanical & control, Construction of Pump house and Performed the safe extraction of deep well equipment to facilitate windmill construction activities while ensuring compliance with project specifications and safety standards.',
@@ -334,26 +373,8 @@ export const PROJECTS_DATA: Project[] = [
       'Safety and environmental compliance'
     ]
   },
-   {
-    id: 'p5',
-    title: 'Deep Well Drilling, Supply of ALL Materials & Construction of Pump house',
-    category: ['supply', 'drilling'],
-    description: 'Successfully Completed Deep Well Drilling Projects in New CLark City, Supply of materials and Construction of Pump House.',
-    location: 'New Clark City, Tarlac',
-    client: 'BCDA - Maynilad',
-    completionDate: '2024',
-    image: '/images/portfolio_images/ncc.mp4',
-    images: [
-      '/images/portfolio_images/ncc.mp4'
-    ],
-    highlights: [
-      'Penetrated hard formation with rotary rig',
-      'Completion of pump house with high-quality architectural finishes',
-      'Supply all materials on time - GenSet, Electro-Mech, Controller, Pipes'
-    ]
-  },
   {
-    id: 'p6',
+    id: 'p7',
     title: 'Deep Well Rehabilitation & Yield Recovery',
     category: 'maintenance',
     description: 'Rehabilitation of Six (6) Deep Wells at the Refinery, Resulting in Increased Flow Rate and Extended Well Service Life',
@@ -380,7 +401,7 @@ export const PROJECTS_DATA: Project[] = [
     ]
   },
    {
-    id: 'p7',
+    id: 'p8',
     title: 'Supply and Construction of a Deep Well for Farm Water Supply',
     category: ['supply', 'drilling'],
     description: 'Delivered a complete deep well drilling ,supply of electro mechanical & control and construction solution to provide a reliable and sustainable water supply for agricultural operations.',
@@ -402,7 +423,7 @@ export const PROJECTS_DATA: Project[] = [
     ]
   },
    {
-    id: 'p8',
+    id: 'p9',
     title: 'Professional Repair Services for Submersible Motors',
     category: 'servicing',
     description: 'Comprehensive inspection and repair of submersible motors to restore optimal performance, improve reliability, and minimize equipment downtime.',

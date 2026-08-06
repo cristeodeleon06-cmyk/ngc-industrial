@@ -37,6 +37,7 @@ export interface Project {
   image: string;
   images?: string[];
   highlights: string[];
+  videoEmbedUrl?: string;
 }
 
 export interface ServiceDetail {
