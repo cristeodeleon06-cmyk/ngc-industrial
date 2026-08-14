@@ -46,9 +46,57 @@ export interface OngoingProject {
 }
 
 export const ONGOING_PROJECTS_DATA: OngoingProject[] = [
-  
   {
     id: 'op1',
+    title: 'Another Deep Well Construction Project for SFWD | Northwoods Subdivision',
+    client: 'San Fernando Water District',
+    location: 'Northwoods Subd., Pampanga',
+    category: 'drilling',
+    categories: ['drilling', 'installation'],
+    status: 'In Progress (Re-touching of Paint)',
+    progress: 13,
+    startDate: 'August 2026',
+    targetCompletion: 'November - December 2026',
+    description: 'This project involves professional drilling and well construction activities aimed at developing a dependable groundwater source to support the areas growing water requirements. With quality workmanship, proper equipment, and proven drilling methods, we continue to deliver water infrastructure solutions built for long-term performance and reliability.',
+    currentPhase: 'Mobilization',
+    image: '/images/OngoingProj/sfwdN2.jpg',
+    gallery: [
+        '/images/OngoingProj/sfwdN1.jpg',
+        '/images/OngoingProj/sfwdN2.jpg',
+        '/images/OngoingProj/sfwdN3.jpg',
+        '/images/OngoingProj/sfwdN4.jpg',
+        '/images/OngoingProj/sfwdN5.jpg',
+        '/images/OngoingProj/sfwdN6.jpg',
+        '/images/OngoingProj/sfwdN7.jpg',
+    ],
+    scopeOfWork: [
+      'Mobilization of heavy-duty crawler-rotary drilling rig & support equipment',
+      'Pilot hole drilling with bentonite-polymer mud circulation',
+      'Geophysical logging and electric correlation to determine target aquifer strata',
+      'Borehole reaming & enlargement',
+      'Installation of casing pipes',
+      'Well-development using high-pressure surging and continuous multi-stage pumping yield tests',
+      'Installations of Pump and Motor',
+      'Cleaning of Site - Demobilization'
+    ],
+    milestones: [
+      { phase: 'Mobilization & Rig Setup', status: 'active' },
+      { phase: 'Pilot Hole Completion', status: 'upcoming' },
+      { phase: 'Geophysical logging and electric correlation of strata', status: 'upcoming' },
+      { phase: 'Borehole Reaming & Enlargement', status: 'upcoming' },
+      { phase: 'Casing & Screen Installation', status: 'upcoming' },
+      { phase: 'Well Development & Yield Testing', status: 'upcoming' },
+      { phase: 'Installations of Pump and Motor', status: 'upcoming' },
+      { phase: 'Cleaning of Site - Demobilization', status: 'upcoming' },
+    ],
+    specs: [
+      { label: 'Equipment Deployed', value: 'Crawler - Rotary Drilling Rig' },
+      { label: 'Contract Project', value: 'Design and Build' }
+    ]
+  },
+  
+  {
+    id: 'op2',
     title: 'Construction of Deep Well Drilling for Calumpit Water District',
     client: 'Calumpit Water District',
     location: 'Calumpit, Bulacan',
@@ -211,7 +259,7 @@ export const OngoingProjects: React.FC<OngoingProjectsProps> = ({ onBackToHome, 
             <Activity className="w-7 h-7 text-emerald-400 animate-pulse shrink-0" />
             <div>
               <span className="text-xs uppercase font-extrabold text-slate-400 block tracking-wider mb-0.5">System Status</span>
-              <span className="text-sm sm:text-base text-white font-black tracking-tight">1 Major Contract Active</span>
+              <span className="text-sm sm:text-base text-white font-black tracking-tight">2 Major Contract Active</span>
             </div>
           </div>
         </div>
