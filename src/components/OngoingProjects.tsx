@@ -53,12 +53,12 @@ export const ONGOING_PROJECTS_DATA: OngoingProject[] = [
     location: 'Northwoods Subd., Pampanga',
     category: 'drilling',
     categories: ['drilling', 'installation'],
-    status: 'In Progress (Re-touching of Paint)',
+    status: 'In Progress',
     progress: 25,
     startDate: 'August 2026',
     targetCompletion: 'November - December 2026',
     description: 'This project involves professional drilling and well construction activities aimed at developing a dependable groundwater source to support the areas growing water requirements. With quality workmanship, proper equipment, and proven drilling methods, we continue to deliver water infrastructure solutions built for long-term performance and reliability.',
-    currentPhase: 'Mobilization',
+    currentPhase: 'Drilling of Pilot Hole',
     image: '/images/OngoingProj/sfwdN2.jpg',
     gallery: [
         '/images/OngoingProj/sfwdN1.jpg',
@@ -102,11 +102,11 @@ export const ONGOING_PROJECTS_DATA: OngoingProject[] = [
     location: 'Calumpit, Bulacan',
     category: 'drilling',
     status: 'In Progress (Drilling of Pilot Hole)',
-    progress: 95,
+    progress: 100,
     startDate: 'June - Mid 2026',
     targetCompletion: 'September - Mid 2026',
     description: 'This project involved the construction of a deep water well for Calumpit Water District, utilizing advanced rotary drilling methods to develop a reliable and sustainable groundwater source. Executed in accordance with industry standards, the project enhances water supply capacity while ensuring long-term performance, efficiency, and dependable service for the communities served by the district.',
-    currentPhase: 'Drilling of Pilot Hole',
+    currentPhase: 'Completed',
     image: '/images/CalumpitWD.mp4',
     gallery: [
         '/images/CalumpitWD.mp4',
@@ -126,11 +126,56 @@ export const ONGOING_PROJECTS_DATA: OngoingProject[] = [
       { phase: 'Borehole Reaming & Enlargement', status: 'completed' },
       { phase: 'Casing & Screen Installation', status: 'completed' },
       { phase: 'Well Development & Yield Testing', status: 'completed' },
-      { phase: 'Cleaning of Site - Demobilization', status: 'active' },
+      { phase: 'Cleaning of Site - Demobilization', status: 'completed' },
     ],
     specs: [
       { label: 'Equipment Deployed', value: 'Crawler - Rotary Drilling Rig' },
       { label: 'Contract Project', value: 'Drilling' }
+    ]
+  },
+
+  {
+    id: 'op3',
+    title: 'Deep Well Drilling for SKZ Farm | Percussion Drilling Method',
+    client: 'SKZ Farm',
+    location: 'Alfonso, Cavite',
+    category: 'drilling',
+    categories: ['drilling', 'installation'],
+    status: 'In Progress',
+    progress: 17,
+    startDate: 'August 2026',
+    targetCompletion: 'November - December 2026',
+    description: 'Another step toward a reliable and sustainable water supply! 💧 Our team is carrying out Deep Well Drilling for SKZ Farm using the Percussion Drilling Method, a proven drilling technique for penetrating challenging subsurface formations and reaching potential groundwater sources.',
+    currentPhase: 'Drilling of Pilot Hole',
+    image: '/images/OngoingProj/skz1.jpg',
+    gallery: [
+        '/images/OngoingProj/skz1.jpg',
+        '/images/OngoingProj/skz2.jpg',
+        '/images/OngoingProj/skz3.jpg',
+        '/images/OngoingProj/skz4.jpg',
+        '/images/OngoingProj/skz5.jpg',
+        '/images/OngoingProj/skz6.jpg',
+       
+    ],
+    scopeOfWork: [
+      'Mobilization of heavy-duty Percussion drilling rig & support equipment',
+      'Pilot hole drilling', 
+      'Installation of casing pipes',
+      'Well-development using high-pressure surging and continuous multi-stage pumping yield tests',
+      'Installation and Supply of Electro - Mechanical',
+      'Cleaning of Site - Demobilization'
+    ],
+    milestones: [
+      { phase: 'Mobilization & Rig Setup', status: 'completed' },
+      { phase: 'Pilot Hole Completion', status: 'active' },
+      { phase: 'Casing & Screen Installation', status: 'upcoming' },
+      { phase: 'Well Development & Yield Testing', status: 'upcoming' },
+      { phase: 'Installation and Supply of Electro-Mechanical', status: 'upcoming' },
+      { phase: 'Cleaning of Site - Demobilization', status: 'upcoming' }
+    ],
+    specs: [
+      { label: 'Equipment Deployed', value: 'Percussion Drilling Rig' },
+      { label: 'Contract Project', value: 'Drilling and Supply of Materials' }
     ]
   },
 ];
@@ -259,7 +304,7 @@ export const OngoingProjects: React.FC<OngoingProjectsProps> = ({ onBackToHome, 
             <Activity className="w-7 h-7 text-emerald-400 animate-pulse shrink-0" />
             <div>
               <span className="text-xs uppercase font-extrabold text-slate-400 block tracking-wider mb-0.5">System Status</span>
-              <span className="text-sm sm:text-base text-white font-black tracking-tight">2 Major Contract Active</span>
+              <span className="text-sm sm:text-base text-white font-black tracking-tight">3 Major Contract Active</span>
             </div>
           </div>
         </div>
