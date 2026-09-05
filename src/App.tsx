@@ -9,11 +9,12 @@ import { Certifications } from './components/Certifications';
 import { Footer } from './components/Footer';
 import { FloatingContact } from './components/FloatingContact';
 import { OngoingProjects } from './components/OngoingProjects';
+import { MinorCompletedProjects } from './components/MinorCompletedProjects';
 import { Check, X } from 'lucide-react';
 
 export default function App() {
   const [activeSection, setActiveSection] = useState('hero');
-  const [currentPage, setCurrentPage] = useState<'home' | 'ongoing'>('home');
+  const [currentPage, setCurrentPage] = useState<'home' | 'ongoing' | 'minor'>('home');
   const [inquiryService, setInquiryService] = useState<'drilling' | 'supply' | 'maintenance'>('drilling');
   const [toast, setToast] = useState<{ message: string; type: 'success' | 'info' | 'error' } | null>(null);
 
@@ -77,6 +78,13 @@ export default function App() {
       return;
     }
 
+    if (sectionId === 'minor-projects') {
+      setCurrentPage('minor');
+      setActiveSection('portfolio');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      return;
+    }
+
     if (currentPage !== 'home') {
       setCurrentPage('home');
       setActiveSection(sectionId);
@@ -131,9 +139,14 @@ export default function App() {
             {/* 6. Professional Certifications Section */}
             <Certifications />
           </>
-        ) : (
+        ) : currentPage === 'ongoing' ? (
           <OngoingProjects 
             onBackToHome={() => handleNavigation('hero')} 
+            onConsult={() => handleNavigation('inquiry')}
+          />
+        ) : (
+          <MinorCompletedProjects
+            onBackToHome={() => handleNavigation('hero')}
             onConsult={() => handleNavigation('inquiry')}
           />
         )}

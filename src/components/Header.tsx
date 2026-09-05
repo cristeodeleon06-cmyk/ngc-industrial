@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { NGCLogo } from './NGCLogo';
-import { Phone, Mail, Clock, Menu, X, ArrowRight, ShieldCheck, ChevronDown, Grid, Globe, Building2 } from 'lucide-react';
+import { Phone, Mail, Clock, Menu, X, ArrowRight, ShieldCheck, ChevronDown, Grid, Globe, Building2, Layers } from 'lucide-react';
 
 interface HeaderProps {
   onNavigate: (sectionId: string) => void;
@@ -83,7 +83,7 @@ export const Header: React.FC<HeaderProps> = ({ onNavigate, activeSection }) => 
                   <button
                     onClick={() => handleNavClick('portfolio')}
                     className={`text-sm font-semibold tracking-wide transition-colors relative py-1 hover:text-[#FACC15] flex items-center gap-1 cursor-pointer ${
-                      activeSection === item.id || activeSection === 'ongoing-projects' || activeSection === 'trusted-clients-section'
+                      activeSection === item.id || activeSection === 'ongoing-projects' || activeSection === 'home-ongoing-projects' || activeSection === 'minor-projects' || activeSection === 'trusted-clients-section'
                         ? isScrolled ? 'text-[#0F172A] font-extrabold' : 'text-[#FACC15] font-extrabold'
                         : isScrolled ? 'text-slate-600' : 'text-slate-300'
                     }`}
@@ -91,7 +91,7 @@ export const Header: React.FC<HeaderProps> = ({ onNavigate, activeSection }) => 
                   >
                     {item.label}
                     <ChevronDown className="w-4 h-4 opacity-70 group-hover:rotate-180 transition-transform duration-300" />
-                    {(activeSection === item.id || activeSection === 'ongoing-projects' || activeSection === 'trusted-clients-section') && (
+                    {(activeSection === item.id || activeSection === 'ongoing-projects' || activeSection === 'home-ongoing-projects' || activeSection === 'minor-projects' || activeSection === 'trusted-clients-section') && (
                       <span className="absolute bottom-3 left-0 w-full h-0.5 bg-[#FACC15] rounded-full" />
                     )}
                   </button>
@@ -116,6 +116,22 @@ export const Header: React.FC<HeaderProps> = ({ onNavigate, activeSection }) => 
                         </div>
                       </button>
 
+                      <button
+                        onClick={() => handleNavClick('minor-projects')}
+                        className="w-full text-left py-2 px-3 rounded-xl hover:bg-slate-900 transition-colors flex items-start gap-2.5 group/item cursor-pointer"
+                      >
+                        <div className="p-1.5 rounded-lg bg-slate-900 text-[#FACC15] group-hover/item:bg-[#FACC15] group-hover/item:text-slate-950 transition-colors shrink-0">
+                          <Layers className="w-4 h-4" />
+                        </div>
+                        <div>
+                          <div className="text-xs font-black text-white group-hover/item:text-[#FACC15] transition-colors leading-none mb-1">
+                            Minor Completed Projects
+                          </div>
+                          <div className="text-[10px] text-slate-400 font-medium">
+                            Specialized in drilling, rehabilitation , repairs & maintenance jobs
+                          </div>
+                        </div>
+                      </button>
                       <button
                         onClick={() => handleNavClick('home-ongoing-projects')}
                         className="w-full text-left py-2 px-3 rounded-xl hover:bg-slate-900 transition-colors flex items-start gap-2.5 group/item cursor-pointer"
@@ -218,7 +234,7 @@ export const Header: React.FC<HeaderProps> = ({ onNavigate, activeSection }) => 
                   <button
                     onClick={() => handleNavClick(item.id)}
                     className={`text-left py-2 px-3 rounded-md text-base font-semibold transition-colors flex items-center justify-between cursor-pointer ${
-                      activeSection === item.id || (isPortfolio && ['ongoing-projects', 'trusted-clients-section'].includes(activeSection))
+                      activeSection === item.id || (isPortfolio && ['ongoing-projects', 'home-ongoing-projects', 'minor-projects', 'trusted-clients-section'].includes(activeSection))
                         ? 'bg-[#FACC15]/10 text-yellow-400 border-l-4 border-[#FACC15] pl-2'
                         : 'text-slate-300 hover:bg-slate-900 hover:text-white'
                     }`}
@@ -235,6 +251,13 @@ export const Header: React.FC<HeaderProps> = ({ onNavigate, activeSection }) => 
                       >
                         <span className="w-1.5 h-1.5 rounded-full bg-slate-600" />
                         Major Completed Projects
+                      </button>
+                      <button
+                        onClick={() => handleNavClick('minor-projects')}
+                        className="text-left py-1 text-xs font-semibold text-slate-400 hover:text-white flex items-center gap-2 cursor-pointer"
+                      >
+                        <span className="w-1.5 h-1.5 rounded-full bg-slate-600" />
+                        Minor Completed Projects
                       </button>
                       <button
                         onClick={() => handleNavClick('home-ongoing-projects')}

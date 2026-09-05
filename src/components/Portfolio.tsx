@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { PROJECTS_DATA } from '../data';
 import { Project } from '../types';
-import { MapPin, Calendar, Building2, Check, Grid, Briefcase, ChevronLeft, ChevronRight, X, Maximize2, Activity, ArrowRight, ArrowUpRight } from 'lucide-react';
+import { MapPin, Calendar, Building2, Check, Grid, Briefcase, ChevronLeft, ChevronRight, X, Maximize2, Activity, ArrowRight, ArrowUpRight, Layers } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
 import { ONGOING_PROJECTS_DATA } from './OngoingProjects';
 
@@ -586,6 +586,29 @@ export const Portfolio: React.FC<PortfolioProps> = ({ onNavigate }) => {
             />
           )}
         </AnimatePresence>
+
+        {/* Banner linking to Minor Completed Projects */}
+        <div className="bg-slate-900 border border-slate-800 rounded-3xl p-6 sm:p-8 flex flex-col sm:flex-row items-center justify-between gap-6 shadow-xl" id="minor-projects-callout">
+          <div className="space-y-1 text-center sm:text-left">
+            <div className="inline-flex items-center gap-1.5 text-xs font-black uppercase tracking-wider text-[#FACC15]">
+              <Layers className="w-4 h-4" /> Specialized Engineering Works
+            </div>
+            <h3 className="text-xl sm:text-2xl font-black text-white">
+              Looking for Minor Completed Projects & Field Servicies?
+            </h3>
+            <p className="text-slate-400 text-sm max-w-xl font-medium">
+              Explore our documented records for deep well drilling, repairs, pump pull-outs, borehole CCTV camera inspections, chemical well rehabilitation, and electro-mechanical maintenance.
+            </p>
+          </div>
+          <button
+            onClick={() => onNavigate('minor-projects')}
+            className="bg-[#FACC15] hover:bg-yellow-500 text-slate-950 font-black text-xs uppercase tracking-wider px-6 py-3.5 rounded-xl shadow-lg transition-all duration-300 flex items-center gap-2 shrink-0 cursor-pointer border-b-2 border-amber-600"
+            id="view-minor-projects-btn"
+          >
+            Explore Minor Projects
+            <ArrowRight className="w-4 h-4" />
+          </button>
+        </div>
 
         {/* On Going Projects section with minimal layout (image/video, title, location, progress bar only) */}
         <div className="pt-24 border-t border-slate-100" id="home-ongoing-projects">
