@@ -126,6 +126,48 @@ export const MINOR_PROJECTS_DATA: MinorProject[] = [
       { label: 'Test Pressure', value: '' }
     ]
   },
+  {
+    id: 'mp-5',
+    title: 'Constructions of New Deep Well in Poblacion, Calumpit, Bulacan',
+    client: 'CAWADI',
+    location: 'Calumpit, Bulacan',
+    category: 'drilling',
+    completionDate: 'Completed September 2026',
+    description: 'CAWADI - Successfully carried out the construction of a new deep well designed to provide a reliable and sustainable water supply for the area.',
+    images: [
+      '/images/CalumpitWD.mp4',
+    ],
+    keyDetails: [
+    
+    ],
+    specs: [
+      { label: 'Equipment', value: 'Rotary Rig' },
+    ]
+  },
+  {
+    id: 'mp-6',
+    title: '3 Deep wells - Rehabilitation and Data Gathering of Existing Deep Well',
+    client: 'Terra Solar',
+    location: 'Nueva Ecija',
+    category: 'rehabilitation',
+    completionDate: 'Completed September 2026',
+    description: 'Conducted rehabilitation works and comprehensive data gathering for an existing deep well to assess its current condition and performance. The activity focused on restoring well functionality while collecting essential well data to support proper evaluation, monitoring, and long-term operational planning.',
+    images: [
+      '/images/MinorProj/tera1.jpg',
+      '/images/MinorProj/tera2.jpg',
+      '/images/MinorProj/tera3.jpg',
+      '/images/MinorProj/tera4.jpg',
+      '/images/MinorProj/tera5.jpg',
+      '/images/MinorProj/tera6.jpg'
+    ],
+    keyDetails: [
+    
+    ],
+    specs: [
+      { label: 'Discharge Restored', value: '+10% Flow Rate & Gathering Data of well' },
+      { label: 'Method', value: '24hrs Test Pumping - Volumetric' }
+    ]
+  },
   
 ];
 

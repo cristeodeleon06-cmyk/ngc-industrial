@@ -54,7 +54,7 @@ export const ONGOING_PROJECTS_DATA: OngoingProject[] = [
     category: 'drilling',
     categories: ['drilling', 'installation'],
     status: 'In Progress',
-    progress: 25,
+    progress: 63,
     startDate: 'August 2026',
     targetCompletion: 'November - December 2026',
     description: 'This project involves professional drilling and well construction activities aimed at developing a dependable groundwater source to support the areas growing water requirements. With quality workmanship, proper equipment, and proven drilling methods, we continue to deliver water infrastructure solutions built for long-term performance and reliability.',
@@ -81,11 +81,11 @@ export const ONGOING_PROJECTS_DATA: OngoingProject[] = [
     ],
     milestones: [
       { phase: 'Mobilization & Rig Setup', status: 'completed' },
-      { phase: 'Pilot Hole Completion', status: 'active' },
-      { phase: 'Geophysical logging and electric correlation of strata', status: 'upcoming' },
-      { phase: 'Borehole Reaming & Enlargement', status: 'upcoming' },
-      { phase: 'Casing & Screen Installation', status: 'upcoming' },
-      { phase: 'Well Development & Yield Testing', status: 'upcoming' },
+      { phase: 'Pilot Hole Completion', status: 'completed' },
+      { phase: 'Geophysical logging and electric correlation of strata', status: 'completed' },
+      { phase: 'Borehole Reaming & Enlargement', status: 'completed' },
+      { phase: 'Casing & Screen Installation', status: 'completed' },
+      { phase: 'Well Development & Yield Testing', status: 'active' },
       { phase: 'Installations of Pump and Motor', status: 'upcoming' },
       { phase: 'Cleaning of Site - Demobilization', status: 'upcoming' },
     ],
@@ -95,7 +95,7 @@ export const ONGOING_PROJECTS_DATA: OngoingProject[] = [
     ]
   },
   
-  {
+  /*{
     id: 'op2',
     title: 'Construction of Deep Well Drilling for Calumpit Water District',
     client: 'Calumpit Water District',
@@ -132,10 +132,10 @@ export const ONGOING_PROJECTS_DATA: OngoingProject[] = [
       { label: 'Equipment Deployed', value: 'Crawler - Rotary Drilling Rig' },
       { label: 'Contract Project', value: 'Drilling' }
     ]
-  },
+  },*/
 
   {
-    id: 'op3',
+    id: 'op2',
     title: 'Deep Well Drilling for SKZ Farm | Percussion Drilling Method',
     client: 'SKZ Farm',
     location: 'Alfonso, Cavite',
@@ -176,6 +176,87 @@ export const ONGOING_PROJECTS_DATA: OngoingProject[] = [
     specs: [
       { label: 'Equipment Deployed', value: 'Percussion Drilling Rig' },
       { label: 'Contract Project', value: 'Drilling and Supply of Materials' }
+    ]
+  },
+  {
+    id: 'op3',
+    title: 'Deep Well Construction in La Pas, Turu Area',
+    client: 'Balibago',
+    location: 'Pampanga',
+    category: 'drilling',
+    status: 'In Progress (Drilling of Pilot Hole)',
+    progress: 17,
+    startDate: 'September 2026',
+    targetCompletion: 'November - Mid 2026',
+    description: 'This project involved the construction of a deep water well for La Pas, Turu, utilizing advanced rotary drilling methods to develop a reliable and sustainable groundwater source. Executed in accordance with industry standards, the project enhances water supply capacity while ensuring long-term performance, efficiency, and dependable service for the communities served by the district.',
+    currentPhase: 'Drilling of Pilot Hole',
+    image: '/images/OngoingProj/lapas1.jpg',
+    gallery: [
+        '/images/OngoingProj/lapas1.jpg',
+        '/images/OngoingProj/lapas2.jpg',
+        '/images/OngoingProj/lapas3.jpg'
+    ],
+    scopeOfWork: [
+      'Mobilization of heavy-duty crawler-rotary drilling rig & support equipment',
+      'Pilot hole drilling with bentonite-polymer mud circulation',
+      'Geophysical logging and electric correlation to determine target aquifer strata',
+      'Borehole reaming & enlargement',
+      'Installation of casing pipes',
+      'Well-development using high-pressure surging and continuous multi-stage pumping yield tests',
+      'Cleaning of Site - Demobilization'
+    ],
+    milestones: [
+      { phase: 'Mobilization & Rig Setup', status: 'active' },
+      { phase: 'Pilot Hole Completion', status: 'upcoming' },
+      { phase: 'Borehole Reaming & Enlargement', status: 'upcoming' },
+      { phase: 'Casing & Screen Installation', status: 'upcoming' },
+      { phase: 'Well Development & Yield Testing', status: 'upcoming' },
+      { phase: 'Cleaning of Site - Demobilization', status: 'upcoming' },
+    ],
+    specs: [
+      { label: 'Equipment Deployed', value: 'Crawler - Rotary Drilling Rig' },
+      { label: 'Contract Project', value: 'Drilling' }
+    ]
+  },
+  {
+    id: 'op4',
+    title: 'Another Deep Well Drilling Construction in Mariveles, Bataan',
+    client: 'Mariwad',
+    location: 'Bataan',
+    category: 'drilling',
+    status: 'In Progress (Drilling of Pilot Hole)',
+    progress: 25,
+    startDate: 'September 2026',
+    targetCompletion: 'November - Mid 2026',
+    description: 'Successfully commenced another deep well drilling project in Mariveles, Bataan, as part of our continuing commitment to developing reliable and sustainable groundwater sources. The project includes the construction of a new deep well designed to meet the water supply requirements of the area.',
+    currentPhase: 'Drilling of Pilot Hole',
+    image: '/images/OngoingProj/bataan1.jpg',
+    gallery: [
+       '/images/OngoingProj/bataan1.jpg',
+       '/images/OngoingProj/bataan2.jpg',
+       '/images/OngoingProj/bataan3.jpg',
+       '/images/OngoingProj/bataan4.jpg'
+    ],
+    scopeOfWork: [
+      'Mobilization of heavy-duty crawler-rotary drilling rig & support equipment',
+      'Pilot hole drilling with bentonite-polymer mud circulation',
+      'Geophysical logging and electric correlation to determine target aquifer strata',
+      'Borehole reaming & enlargement',
+      'Installation of casing pipes',
+      'Well-development using high-pressure surging and continuous multi-stage pumping yield tests',
+      'Cleaning of Site - Demobilization'
+    ],
+    milestones: [
+      { phase: 'Mobilization & Rig Setup', status: 'completed' },
+      { phase: 'Pilot Hole Completion', status: 'active' },
+      { phase: 'Borehole Reaming & Enlargement', status: 'upcoming' },
+      { phase: 'Casing & Screen Installation', status: 'upcoming' },
+      { phase: 'Well Development & Yield Testing', status: 'upcoming' },
+      { phase: 'Cleaning of Site - Demobilization', status: 'upcoming' },
+    ],
+    specs: [
+      { label: 'Equipment Deployed', value: 'Crawler - Rotary Drilling Rig' },
+      { label: 'Contract Project', value: 'Drilling' }
     ]
   },
 ];
@@ -304,7 +385,7 @@ export const OngoingProjects: React.FC<OngoingProjectsProps> = ({ onBackToHome, 
             <Activity className="w-7 h-7 text-emerald-400 animate-pulse shrink-0" />
             <div>
               <span className="text-xs uppercase font-extrabold text-slate-400 block tracking-wider mb-0.5">System Status</span>
-              <span className="text-sm sm:text-base text-white font-black tracking-tight">3 Major Contract Active</span>
+              <span className="text-sm sm:text-base text-white font-black tracking-tight">4 Major Contract Active</span>
             </div>
           </div>
         </div>
