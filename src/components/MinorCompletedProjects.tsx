@@ -40,6 +40,50 @@ export interface MinorProject {
 export const MINOR_PROJECTS_DATA: MinorProject[] = [
   {
     id: 'mp-1',
+    title: 'Deep Well Drilling for SKZ Farm | Percussion Drilling Method',
+    client: 'SKZ Poultry Farm',
+    location: 'Gen. Emilio Aguinaldo, Cavite',
+    category: 'drilling and electro-mech',
+    completionDate: 'Completed November 2026',
+    description: '',
+    images: [
+      '/images/MinorProj/skzfinal.mp4',
+      '/images/MinorProj/skz2.jpg',
+      '/images/MinorProj/skz3.jpg',
+      '/images/MinorProj/skz4.jpg',
+      '/images/MinorProj/skz1.jpg'
+    ],
+    keyDetails: [
+      
+    ],
+    specs: [
+      { label: 'Equipment', value: 'Percussion Rig' },
+
+    ]
+  },
+  {
+    id: 'mp-2',
+    title: 'Another Deep Well Construction Project for SFWD | Northwoods Subdivision',
+    client: 'San Fernando Water District',
+    location: 'Northwoods Subd.',
+    category: 'drilling and electro-mech',
+    completionDate: 'Completed November 2026',
+    description: '',
+    images: [
+      '/images/MinorProj/Northwoods.mp4',
+      '/images/MinorProj/northwoods1.jpg',
+      '/images/MinorProj/northwoods2.jpg',
+      '/images/MinorProj/northwoods3.jpg'
+    ],
+    keyDetails: [
+      
+    ],
+    specs: [
+      { label: 'Equipment', value: 'Rotary Rig' },
+    ]
+  },
+  {
+    id: 'mp-3',
     title: 'Construction of a Deep Water Well in Capijana Village',
     client: 'Capijana Village',
     location: 'San Rafael, Bulacan',
@@ -58,7 +102,7 @@ export const MINOR_PROJECTS_DATA: MinorProject[] = [
     ]
   },
   {
-    id: 'mp-2',
+    id: 'mp-4',
     title: 'Deep Well Chemical Rehabilitation & High-Pressure Surging',
     client: 'Petron Refinery',
     location: 'Limay, Bataan',
@@ -80,7 +124,7 @@ export const MINOR_PROJECTS_DATA: MinorProject[] = [
     ]
   },
   {
-    id: 'mp-3',
+    id: 'mp-5',
     title: 'Downhole Dual-Camera CCTV Well Logging & Casing Inspection',
     client: 'Petron Refinery',
     location: 'Limay, Bataan',
@@ -102,7 +146,7 @@ export const MINOR_PROJECTS_DATA: MinorProject[] = [
     ]
   },
   {
-    id: 'mp-4',
+    id: 'mp-6',
     title: 'Pipe Laying',
     client: 'SFWD',
     location: 'San Fernando, Pampanga',
@@ -127,7 +171,7 @@ export const MINOR_PROJECTS_DATA: MinorProject[] = [
     ]
   },
   {
-    id: 'mp-5',
+    id: 'mp-7',
     title: 'Constructions of New Deep Well in Poblacion, Calumpit, Bulacan',
     client: 'CAWADI',
     location: 'Calumpit, Bulacan',
@@ -145,7 +189,7 @@ export const MINOR_PROJECTS_DATA: MinorProject[] = [
     ]
   },
   {
-    id: 'mp-6',
+    id: 'mp-8',
     title: '3 Deep wells - Rehabilitation and Data Gathering of Existing Deep Well',
     client: 'Terra Solar',
     location: 'Nueva Ecija',

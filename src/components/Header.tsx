@@ -100,6 +100,22 @@ export const Header: React.FC<HeaderProps> = ({ onNavigate, activeSection }) => 
                   <div className="absolute top-full left-1/2 -translate-x-1/2 pt-1 hidden group-hover:block w-72 z-50 animate-in fade-in slide-in-from-top-2 duration-200">
                     <div className="bg-slate-950/95 border border-slate-800 text-white rounded-2xl shadow-2xl p-2.5 flex flex-col gap-1 backdrop-blur-md">
                       <button
+                        onClick={() => handleNavClick('home-ongoing-projects')}
+                        className="w-full text-left py-2 px-3 rounded-xl hover:bg-slate-900 transition-colors flex items-start gap-2.5 group/item cursor-pointer"
+                      >
+                        <div className="p-1.5 rounded-lg bg-slate-900 text-[#FACC15] group-hover/item:bg-[#FACC15] group-hover/item:text-slate-950 transition-colors shrink-0">
+                          <Clock className="w-4 h-4" />
+                        </div>
+                        <div>
+                          <div className="text-xs font-black text-white group-hover/item:text-[#FACC15] transition-colors leading-none mb-1">
+                            On Going Projects
+                          </div>
+                          <div className="text-[10px] text-slate-400 font-medium">
+                            Live active client installations & contracts
+                          </div>
+                        </div>
+                      </button>
+                      <button
                         onClick={() => handleNavClick('portfolio')}
                         className="w-full text-left py-2 px-3 rounded-xl hover:bg-slate-900 transition-colors flex items-start gap-2.5 group/item cursor-pointer"
                       >
@@ -132,22 +148,7 @@ export const Header: React.FC<HeaderProps> = ({ onNavigate, activeSection }) => 
                           </div>
                         </div>
                       </button>
-                      <button
-                        onClick={() => handleNavClick('home-ongoing-projects')}
-                        className="w-full text-left py-2 px-3 rounded-xl hover:bg-slate-900 transition-colors flex items-start gap-2.5 group/item cursor-pointer"
-                      >
-                        <div className="p-1.5 rounded-lg bg-slate-900 text-[#FACC15] group-hover/item:bg-[#FACC15] group-hover/item:text-slate-950 transition-colors shrink-0">
-                          <Clock className="w-4 h-4" />
-                        </div>
-                        <div>
-                          <div className="text-xs font-black text-white group-hover/item:text-[#FACC15] transition-colors leading-none mb-1">
-                            On Going Projects
-                          </div>
-                          <div className="text-[10px] text-slate-400 font-medium">
-                            Live active client installations & contracts
-                          </div>
-                        </div>
-                      </button>
+                      
 
                       <button
                         onClick={() => handleNavClick('trusted-clients-section')}
@@ -246,6 +247,13 @@ export const Header: React.FC<HeaderProps> = ({ onNavigate, activeSection }) => 
                   {isPortfolio && (
                     <div className="pl-6 pr-2 py-1 flex flex-col gap-2 mt-1 border-l-2 border-slate-800 ml-3">
                       <button
+                        onClick={() => handleNavClick('home-ongoing-projects')}
+                        className="text-left py-1 text-xs font-semibold text-slate-400 hover:text-white flex items-center gap-2 cursor-pointer"
+                      >
+                        <span className="w-1.5 h-1.5 rounded-full bg-slate-600 animate-pulse bg-yellow-400" />
+                        On Going Projects
+                      </button>
+                      <button
                         onClick={() => handleNavClick('portfolio')}
                         className="text-left py-1 text-xs font-semibold text-slate-400 hover:text-white flex items-center gap-2 cursor-pointer"
                       >
@@ -258,14 +266,7 @@ export const Header: React.FC<HeaderProps> = ({ onNavigate, activeSection }) => 
                       >
                         <span className="w-1.5 h-1.5 rounded-full bg-slate-600" />
                         Minor Completed Projects
-                      </button>
-                      <button
-                        onClick={() => handleNavClick('home-ongoing-projects')}
-                        className="text-left py-1 text-xs font-semibold text-slate-400 hover:text-white flex items-center gap-2 cursor-pointer"
-                      >
-                        <span className="w-1.5 h-1.5 rounded-full bg-slate-600 animate-pulse bg-yellow-400" />
-                        On Going Projects
-                      </button>
+                      </button>  
                       <button
                         onClick={() => handleNavClick('trusted-clients-section')}
                         className="text-left py-1 text-xs font-semibold text-slate-400 hover:text-white flex items-center gap-2 cursor-pointer"

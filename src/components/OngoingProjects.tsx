@@ -46,7 +46,7 @@ export interface OngoingProject {
 }
 
 export const ONGOING_PROJECTS_DATA: OngoingProject[] = [
-  {
+   /*{
     id: 'op1',
     title: 'Another Deep Well Construction Project for SFWD | Northwoods Subdivision',
     client: 'San Fernando Water District',
@@ -95,7 +95,7 @@ export const ONGOING_PROJECTS_DATA: OngoingProject[] = [
     ]
   },
   
-  /*{
+ {
     id: 'op2',
     title: 'Construction of Deep Well Drilling for Calumpit Water District',
     client: 'Calumpit Water District',
@@ -132,10 +132,10 @@ export const ONGOING_PROJECTS_DATA: OngoingProject[] = [
       { label: 'Equipment Deployed', value: 'Crawler - Rotary Drilling Rig' },
       { label: 'Contract Project', value: 'Drilling' }
     ]
-  },*/
+  },
 
   {
-    id: 'op2',
+    id: 'op1',
     title: 'Deep Well Drilling for SKZ Farm | Percussion Drilling Method',
     client: 'SKZ Farm',
     location: 'Alfonso, Cavite',
@@ -177,9 +177,9 @@ export const ONGOING_PROJECTS_DATA: OngoingProject[] = [
       { label: 'Equipment Deployed', value: 'Percussion Drilling Rig' },
       { label: 'Contract Project', value: 'Drilling and Supply of Materials' }
     ]
-  },
+  },*/
   {
-    id: 'op3',
+    id: 'op1',
     title: 'Deep Well Construction in La Pas, Turu Area',
     client: 'Balibago',
     location: 'Pampanga',
@@ -219,13 +219,13 @@ export const ONGOING_PROJECTS_DATA: OngoingProject[] = [
     ]
   },
   {
-    id: 'op4',
+    id: 'op2',
     title: 'Another Deep Well Drilling Construction in Mariveles, Bataan',
     client: 'Mariwad',
     location: 'Bataan',
     category: 'drilling',
     status: 'In Progress (Drilling of Pilot Hole)',
-    progress: 25,
+    progress: 67,
     startDate: 'September 2026',
     targetCompletion: 'November - Mid 2026',
     description: 'Successfully commenced another deep well drilling project in Mariveles, Bataan, as part of our continuing commitment to developing reliable and sustainable groundwater sources. The project includes the construction of a new deep well designed to meet the water supply requirements of the area.',
@@ -248,10 +248,10 @@ export const ONGOING_PROJECTS_DATA: OngoingProject[] = [
     ],
     milestones: [
       { phase: 'Mobilization & Rig Setup', status: 'completed' },
-      { phase: 'Pilot Hole Completion', status: 'active' },
-      { phase: 'Borehole Reaming & Enlargement', status: 'upcoming' },
-      { phase: 'Casing & Screen Installation', status: 'upcoming' },
-      { phase: 'Well Development & Yield Testing', status: 'upcoming' },
+      { phase: 'Pilot Hole Completion', status: 'completed' },
+      { phase: 'Borehole Reaming & Enlargement', status: 'completed' },
+      { phase: 'Casing & Screen Installation', status: 'completed' },
+      { phase: 'Well Development & Yield Testing', status: 'active' },
       { phase: 'Cleaning of Site - Demobilization', status: 'upcoming' },
     ],
     specs: [
@@ -385,7 +385,7 @@ export const OngoingProjects: React.FC<OngoingProjectsProps> = ({ onBackToHome, 
             <Activity className="w-7 h-7 text-emerald-400 animate-pulse shrink-0" />
             <div>
               <span className="text-xs uppercase font-extrabold text-slate-400 block tracking-wider mb-0.5">System Status</span>
-              <span className="text-sm sm:text-base text-white font-black tracking-tight">4 Major Contract Active</span>
+              <span className="text-sm sm:text-base text-white font-black tracking-tight">2 Major Contract Active</span>
             </div>
           </div>
         </div>
