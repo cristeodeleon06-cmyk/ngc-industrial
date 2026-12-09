@@ -40,6 +40,30 @@ export interface MinorProject {
 export const MINOR_PROJECTS_DATA: MinorProject[] = [
   {
     id: 'mp-1',
+    title: 'Another Deep Well Drilling Construction in Mariveles, Bataan - MARIWAD',
+    client: 'MARIWAD',
+    location: 'Alas-asin High School, Marivels, Bataan',
+    category: 'drilling',
+    completionDate: 'Completed December 2026',
+    description: '',
+    images: [
+      '/images/MinorProj/bataan7.jpg',
+      '/images/MinorProj/bataan1.jpg',
+       '/images/MinorProj/bataan2.jpg',
+       '/images/MinorProj/bataan3.jpg',
+       '/images/MinorProj/bataan4.jpg',
+       '/images/MinorProj/bataan5.jpg',
+       '/images/MinorProj/bataan6.jpg'
+    ],
+    keyDetails: [
+      
+    ],
+    specs: [
+      { label: 'Equipment', value: 'Rotary Rig' },
+    ]
+  },
+  {
+    id: 'mp-2',
     title: 'Deep Well Drilling for SKZ Farm | Percussion Drilling Method',
     client: 'SKZ Poultry Farm',
     location: 'Gen. Emilio Aguinaldo, Cavite',
@@ -48,6 +72,7 @@ export const MINOR_PROJECTS_DATA: MinorProject[] = [
     description: '',
     images: [
       '/images/MinorProj/skzfinal.mp4',
+      '/images/MinorProj/skz5.jpg',
       '/images/MinorProj/skz2.jpg',
       '/images/MinorProj/skz3.jpg',
       '/images/MinorProj/skz4.jpg',
@@ -62,7 +87,7 @@ export const MINOR_PROJECTS_DATA: MinorProject[] = [
     ]
   },
   {
-    id: 'mp-2',
+    id: 'mp-3',
     title: 'Another Deep Well Construction Project for SFWD | Northwoods Subdivision',
     client: 'San Fernando Water District',
     location: 'Northwoods Subd.',
@@ -83,7 +108,7 @@ export const MINOR_PROJECTS_DATA: MinorProject[] = [
     ]
   },
   {
-    id: 'mp-3',
+    id: 'mp-4',
     title: 'Construction of a Deep Water Well in Capijana Village',
     client: 'Capijana Village',
     location: 'San Rafael, Bulacan',
@@ -98,11 +123,10 @@ export const MINOR_PROJECTS_DATA: MinorProject[] = [
     ],
     specs: [
       { label: 'Equipment', value: 'Percussion Rig' },
-
     ]
   },
   {
-    id: 'mp-4',
+    id: 'mp-5',
     title: 'Deep Well Chemical Rehabilitation & High-Pressure Surging',
     client: 'Petron Refinery',
     location: 'Limay, Bataan',
@@ -124,7 +148,7 @@ export const MINOR_PROJECTS_DATA: MinorProject[] = [
     ]
   },
   {
-    id: 'mp-5',
+    id: 'mp-6',
     title: 'Downhole Dual-Camera CCTV Well Logging & Casing Inspection',
     client: 'Petron Refinery',
     location: 'Limay, Bataan',
@@ -146,7 +170,7 @@ export const MINOR_PROJECTS_DATA: MinorProject[] = [
     ]
   },
   {
-    id: 'mp-6',
+    id: 'mp-7',
     title: 'Pipe Laying',
     client: 'SFWD',
     location: 'San Fernando, Pampanga',
@@ -171,7 +195,7 @@ export const MINOR_PROJECTS_DATA: MinorProject[] = [
     ]
   },
   {
-    id: 'mp-7',
+    id: 'mp-8',
     title: 'Constructions of New Deep Well in Poblacion, Calumpit, Bulacan',
     client: 'CAWADI',
     location: 'Calumpit, Bulacan',
@@ -189,7 +213,7 @@ export const MINOR_PROJECTS_DATA: MinorProject[] = [
     ]
   },
   {
-    id: 'mp-8',
+    id: 'mp-9',
     title: '3 Deep wells - Rehabilitation and Data Gathering of Existing Deep Well',
     client: 'Terra Solar',
     location: 'Nueva Ecija',

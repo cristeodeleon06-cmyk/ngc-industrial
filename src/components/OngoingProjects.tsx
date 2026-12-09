@@ -94,46 +94,6 @@ export const ONGOING_PROJECTS_DATA: OngoingProject[] = [
       { label: 'Contract Project', value: 'Design and Build' }
     ]
   },
-  
- {
-    id: 'op2',
-    title: 'Construction of Deep Well Drilling for Calumpit Water District',
-    client: 'Calumpit Water District',
-    location: 'Calumpit, Bulacan',
-    category: 'drilling',
-    status: 'In Progress (Drilling of Pilot Hole)',
-    progress: 100,
-    startDate: 'June - Mid 2026',
-    targetCompletion: 'September - Mid 2026',
-    description: 'This project involved the construction of a deep water well for Calumpit Water District, utilizing advanced rotary drilling methods to develop a reliable and sustainable groundwater source. Executed in accordance with industry standards, the project enhances water supply capacity while ensuring long-term performance, efficiency, and dependable service for the communities served by the district.',
-    currentPhase: 'Completed',
-    image: '/images/CalumpitWD.mp4',
-    gallery: [
-        '/images/CalumpitWD.mp4',
-    ],
-    scopeOfWork: [
-      'Mobilization of heavy-duty crawler-rotary drilling rig & support equipment',
-      'Pilot hole drilling with bentonite-polymer mud circulation',
-      'Geophysical logging and electric correlation to determine target aquifer strata',
-      'Borehole reaming & enlargement',
-      'Installation of casing pipes',
-      'Well-development using high-pressure surging and continuous multi-stage pumping yield tests',
-      'Cleaning of Site - Demobilization'
-    ],
-    milestones: [
-      { phase: 'Mobilization & Rig Setup', status: 'completed' },
-      { phase: 'Pilot Hole Completion', status: 'completed' },
-      { phase: 'Borehole Reaming & Enlargement', status: 'completed' },
-      { phase: 'Casing & Screen Installation', status: 'completed' },
-      { phase: 'Well Development & Yield Testing', status: 'completed' },
-      { phase: 'Cleaning of Site - Demobilization', status: 'completed' },
-    ],
-    specs: [
-      { label: 'Equipment Deployed', value: 'Crawler - Rotary Drilling Rig' },
-      { label: 'Contract Project', value: 'Drilling' }
-    ]
-  },
-
   {
     id: 'op1',
     title: 'Deep Well Drilling for SKZ Farm | Percussion Drilling Method',
@@ -218,7 +178,50 @@ export const ONGOING_PROJECTS_DATA: OngoingProject[] = [
       { label: 'Contract Project', value: 'Drilling' }
     ]
   },
-  {
+   {
+    id: 'op2',
+    title: 'Constuction of Another New Drilling Project (site no.3) at GreenField Subd. - SFWD',
+    client: 'San Fernando Water District',
+    location: 'Green Field Subd., San Fernando, Pampanga',
+    category: 'drilling',
+    status: 'In Progress (Drilling of Pilot Hole)',
+    progress: 25,
+    startDate: 'November 2026',
+    targetCompletion: '1st Quarter of 2027',
+    description: 'This project involved the construction of a deep water well for SFWD, utilizing advanced rotary drilling methods to develop a reliable and sustainable groundwater source. Executed in accordance with industry standards, the project enhances water supply capacity while ensuring long-term performance, efficiency, and dependable service for the communities served by the district.',
+    currentPhase: 'Drilling of Pilot Hole',
+    image: '/images/OngoingProj/Greenfield1.jpg',
+    gallery: [
+        '/images/OngoingProj/Greenfield1.jpg',
+        '/images/OngoingProj/Greenfield2.jpg',
+        '/images/OngoingProj/Greenfield3.jpg',
+        '/images/OngoingProj/Greenfield4.jpg',
+        '/images/OngoingProj/Greenfield5.jpg',
+        '/images/OngoingProj/Greenfield6.jpg'
+    ],
+    scopeOfWork: [
+      'Mobilization of heavy-duty crawler-rotary drilling rig & support equipment',
+      'Pilot hole drilling with bentonite-polymer mud circulation',
+      'Geophysical logging and electric correlation to determine target aquifer strata',
+      'Borehole reaming & enlargement',
+      'Installation of casing pipes',
+      'Well-development using high-pressure surging and continuous multi-stage pumping yield tests',
+      'Cleaning of Site - Demobilization'
+    ],
+    milestones: [
+      { phase: 'Mobilization & Rig Setup', status: 'completed' },
+      { phase: 'Pilot Hole Completion', status: 'active' },
+      { phase: 'Borehole Reaming & Enlargement', status: 'upcoming' },
+      { phase: 'Casing & Screen Installation', status: 'upcoming' },
+      { phase: 'Well Development & Yield Testing', status: 'upcoming' },
+      { phase: 'Cleaning of Site - Demobilization', status: 'upcoming' },
+    ],
+    specs: [
+      { label: 'Equipment Deployed', value: 'Crawler - Rotary Drilling Rig' },
+      { label: 'Contract Project', value: 'Drilling' }
+    ]
+  },
+  /*{
     id: 'op2',
     title: 'Another Deep Well Drilling Construction in Mariveles, Bataan',
     client: 'Mariwad',
@@ -258,7 +261,7 @@ export const ONGOING_PROJECTS_DATA: OngoingProject[] = [
       { label: 'Equipment Deployed', value: 'Crawler - Rotary Drilling Rig' },
       { label: 'Contract Project', value: 'Drilling' }
     ]
-  },
+  },*/
 ];
 
 const getCategoryIcon = (cat: 'drilling' | 'rehabilitation' | 'installation' | 'resistivity' | 'maintenance') => {
@@ -385,7 +388,7 @@ export const OngoingProjects: React.FC<OngoingProjectsProps> = ({ onBackToHome, 
             <Activity className="w-7 h-7 text-emerald-400 animate-pulse shrink-0" />
             <div>
               <span className="text-xs uppercase font-extrabold text-slate-400 block tracking-wider mb-0.5">System Status</span>
-              <span className="text-sm sm:text-base text-white font-black tracking-tight">2 Major Contract Active</span>
+              <span className="text-sm sm:text-base text-white font-black tracking-tight">2 Contracts Active</span>
             </div>
           </div>
         </div>
