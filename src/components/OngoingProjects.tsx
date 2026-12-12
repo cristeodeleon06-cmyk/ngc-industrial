@@ -221,6 +221,221 @@ export const ONGOING_PROJECTS_DATA: OngoingProject[] = [
       { label: 'Contract Project', value: 'Drilling' }
     ]
   },
+  {
+    id: 'op3',
+    title: 'Another Location for Another Constructions of Deep Well Drilling in MARIWAD',
+    client: 'MARIWAD',
+    location: 'Verapaz Subd., Mariveles, Bataan',
+    category: 'drilling',
+    status: 'In Progress (Drilling of Pilot Hole)',
+    progress: 25,
+    startDate: 'December 2026',
+    targetCompletion: '1st Quarter of 2027',
+    description: 'Another construction site successfully established in Mariveles, Bataan, for a new deep well drilling project. Our team continues to expand its operations, delivering reliable groundwater development solutions through quality workmanship, technical expertise, and efficient project execution.',
+    currentPhase: 'Drilling of Pilot Hole',
+    image: '/images/OngoingProj/verapaz2.jpg',
+    gallery: [
+        '/images/OngoingProj/verapaz1.jpg',
+        '/images/OngoingProj/verapaz2.jpg',
+        '/images/OngoingProj/verapaz3.jpg'
+    ],
+    scopeOfWork: [
+      'Mobilization of heavy-duty crawler-rotary drilling rig & support equipment',
+      'Pilot hole drilling with bentonite-polymer mud circulation',
+      'Geophysical logging and electric correlation to determine target aquifer strata',
+      'Borehole reaming & enlargement',
+      'Installation of casing pipes',
+      'Well-development using high-pressure surging and continuous multi-stage pumping yield tests',
+      'Cleaning of Site - Demobilization'
+    ],
+    milestones: [
+      { phase: 'Mobilization & Rig Setup', status: 'completed' },
+      { phase: 'Pilot Hole Completion', status: 'active' },
+      { phase: 'Borehole Reaming & Enlargement', status: 'upcoming' },
+      { phase: 'Casing & Screen Installation', status: 'upcoming' },
+      { phase: 'Well Development & Yield Testing', status: 'upcoming' },
+      { phase: 'Cleaning of Site - Demobilization', status: 'upcoming' },
+    ],
+    specs: [
+      { label: 'Equipment Deployed', value: 'Crawler - Rotary Drilling Rig' },
+      { label: 'Contract Project', value: 'Drilling' }
+    ]
+  },
+  {
+    id: 'op4',
+    title: 'Deep Well Drilling Operations and Supply of Electro-Mech & Controller at the Mountain Foothills – Laur, Nueva Ecija',
+    client: 'Municipal of Laur',
+    location: 'Laur, Nueva Ecija',
+    category: 'drilling',
+    categories: ['drilling', 'installation'],
+    status: 'In Progress',
+    progress: 33,
+    startDate: 'December 2026',
+    targetCompletion: '1st Quarter of 2027',
+    description: 'Deep well drilling operations conducted at the foothills of the mountain range in Laur, Nueva Ecija. Despite the challenging terrain and geological conditions, our team applies appropriate drilling methods and technical expertise to develop groundwater resources and provide reliable water supply solutions.',
+    currentPhase: 'Drilling of Pilot Hole',
+    image: '/images/OngoingProj/laur1.jpg',
+    gallery: [
+        '/images/OngoingProj/laur1.jpg',
+        '/images/OngoingProj/laur2.jpg',
+        '/images/OngoingProj/laur3.jpg',
+        '/images/OngoingProj/laur4.jpg',
+        '/images/OngoingProj/laur5.jpg',
+        '/images/OngoingProj/laur6.jpg'
+    ],
+    scopeOfWork: [
+      'Mobilization of heavy-duty crawler-rotary drilling rig & support equipment',
+      'Pilot hole drilling with bentonite-polymer mud circulation',
+      'Geophysical logging and electric correlation to determine target aquifer strata',
+      'Borehole reaming & enlargement',
+      'Installation of casing pipes',
+      'Well-development using high-pressure surging and continuous multi-stage pumping yield tests',
+      'Installations of Pump and Motor',
+      'Cleaning of Site - Demobilization'
+    ],
+    milestones: [
+      { phase: 'Mobilization & Rig Setup', status: 'completed' },
+      { phase: 'Pilot Hole Completion', status: 'active' },
+      { phase: 'Geophysical logging and electric correlation of strata', status: 'upcoming' },
+      { phase: 'Borehole Reaming & Enlargement', status: 'upcoming' },
+      { phase: 'Casing & Screen Installation', status: 'upcoming' },
+      { phase: 'Well Development & Yield Testing', status: 'upcoming' },
+      { phase: 'Installations of Pump and Motor', status: 'upcoming' },
+      { phase: 'Cleaning of Site - Demobilization', status: 'upcoming' },
+    ],
+    specs: [
+      { label: 'Equipment Deployed', value: 'Crawler - Rotary Drilling Rig' },
+      { label: 'Contract Project', value: 'Design and Build' }
+    ]
+  },
+  {
+    id: 'op5',
+    title: 'New Deep Well Drilling Project – Teresa Waterworks, Angeles City',
+    client: 'Teresa WaterWorks',
+    location: 'Angeles City',
+    category: 'drilling',
+    status: 'In Progress (Drilling of Pilot Hole)',
+    progress: 30,
+    startDate: 'November 2026',
+    targetCompletion: '1st Quarter of 2027',
+    description: 'Another project secured with a new client for the construction of a deep well facility at Teresa Waterworks, Angeles City. Our team is set to undertake the drilling operations, applying our technical expertise and specialized equipment to develop a reliable groundwater source and support the clients water supply requirements.',
+    currentPhase: 'Drilling of Pilot Hole',
+    image: '/images/OngoingProj/teresa1.jpg',
+    gallery: [
+        '/images/OngoingProj/teresa7.jpg',
+        '/images/OngoingProj/teresa1.jpg',
+        '/images/OngoingProj/teresa2.jpg',
+        '/images/OngoingProj/teresa3.jpg',
+        '/images/OngoingProj/teresa4.jpg',
+        '/images/OngoingProj/teresa5.jpg',
+        '/images/OngoingProj/teresa6.jpg'
+    ],
+    scopeOfWork: [
+      'Mobilization of heavy-duty crawler-rotary drilling rig & support equipment',
+      'Pilot hole drilling with bentonite-polymer mud circulation',
+      'Geophysical logging and electric correlation to determine target aquifer strata',
+      'Borehole reaming & enlargement',
+      'Installation of casing pipes',
+      'Well-development using high-pressure surging and continuous multi-stage pumping yield tests',
+      'Cleaning of Site - Demobilization'
+    ],
+    milestones: [
+      { phase: 'Mobilization & Rig Setup', status: 'completed' },
+      { phase: 'Pilot Hole Completion', status: 'active' },
+      { phase: 'Borehole Reaming & Enlargement', status: 'upcoming' },
+      { phase: 'Casing & Screen Installation', status: 'upcoming' },
+      { phase: 'Well Development & Yield Testing', status: 'upcoming' },
+      { phase: 'Cleaning of Site - Demobilization', status: 'upcoming' },
+    ],
+    specs: [
+      { label: 'Equipment Deployed', value: 'Crawler - Rotary Drilling Rig' },
+      { label: 'Contract Project', value: 'Drilling' }
+    ]
+  },
+  {
+    id: 'op6',
+    title: 'Deep Well Drilling Project – Site No. 2 | Calumpit Water District',
+    client: 'CAWADI',
+    location: 'Longos, Calumpit',
+    category: 'drilling',
+    status: 'In Progress (Drilling of Pilot Hole)',
+    progress: 25,
+    startDate: 'November 2026',
+    targetCompletion: '1st Quarter of 2027',
+    description: 'Continuing our partnership with CALUMPIT WATER DISTRICT, our team is undertaking the construction of a second deep well drilling site in Longos, Calumput. This additional groundwater development project aims to establish another reliable water source to support the clients increasing water supply requirements.',
+    currentPhase: 'Drilling of Pilot Hole',
+    image: '/images/OngoingProj/longos1.jpg',
+    gallery: [
+        '/images/OngoingProj/longos7.jpg',
+        '/images/OngoingProj/longos6.jpg',
+        '/images/OngoingProj/longos1.jpg',
+        '/images/OngoingProj/longos2.jpg',
+        '/images/OngoingProj/longos3.jpg',
+        '/images/OngoingProj/longos4.jpg',
+        '/images/OngoingProj/longos5.jpg'
+    ],
+    scopeOfWork: [
+      'Mobilization of heavy-duty crawler-rotary drilling rig & support equipment',
+      'Pilot hole drilling with bentonite-polymer mud circulation',
+      'Geophysical logging and electric correlation to determine target aquifer strata',
+      'Borehole reaming & enlargement',
+      'Installation of casing pipes',
+      'Well-development using high-pressure surging and continuous multi-stage pumping yield tests',
+      'Cleaning of Site - Demobilization'
+    ],
+    milestones: [
+      { phase: 'Mobilization & Rig Setup', status: 'completed' },
+      { phase: 'Pilot Hole Completion', status: 'active' },
+      { phase: 'Borehole Reaming & Enlargement', status: 'upcoming' },
+      { phase: 'Casing & Screen Installation', status: 'upcoming' },
+      { phase: 'Well Development & Yield Testing', status: 'upcoming' },
+      { phase: 'Cleaning of Site - Demobilization', status: 'upcoming' },
+    ],
+    specs: [
+      { label: 'Equipment Deployed', value: 'Crawler - Rotary Drilling Rig' },
+      { label: 'Contract Project', value: 'Drilling' }
+    ]
+  },
+  {
+    id: 'op7',
+    title: 'New Deep Well Drilling Project and Supply of Electro-Mech & Controller – Subdivision Development, Bugion',
+    client: 'Subdivision Development',
+    location: 'Bugion, Calumpit',
+    category: 'drilling',
+    categories: ['drilling', 'installation'],
+    status: 'In Progress',
+    progress: 30,
+    startDate: 'November 2026',
+    targetCompletion: '1st Quarter of 2027',
+    description: 'Another new project awarded by a valued client for the construction of a deep well facility serving a subdivision in Bugion. Our team is committed to delivering efficient drilling operations and developing a dependable groundwater source to meet the subdivisions water supply requirements.',
+    currentPhase: 'Drilling of Pilot Hole',
+    image: '/images/OngoingProj/rocka3.jpg',
+    gallery: [
+        '/images/OngoingProj/rocka3.jpg',
+        '/images/OngoingProj/rocka1.jpg',
+        '/images/OngoingProj/rocka2.jpg'
+    ],
+    scopeOfWork: [
+      'Mobilization of heavy-duty Percussion drilling rig & support equipment',
+      'Pilot hole drilling', 
+      'Installation of casing pipes',
+      'Well-development using high-pressure surging and continuous multi-stage pumping yield tests',
+      'Installation and Supply of Electro - Mechanical',
+      'Cleaning of Site - Demobilization'
+    ],
+    milestones: [
+      { phase: 'Mobilization & Rig Setup', status: 'completed' },
+      { phase: 'Pilot Hole Completion', status: 'completed' },
+      { phase: 'Casing & Screen Installation', status: 'active' },
+      { phase: 'Well Development & Yield Testing', status: 'upcoming' },
+      { phase: 'Installation and Supply of Electro-Mechanical', status: 'upcoming' },
+      { phase: 'Cleaning of Site - Demobilization', status: 'upcoming' }
+    ],
+    specs: [
+      { label: 'Equipment Deployed', value: 'Percussion Drilling Rig' },
+      { label: 'Contract Project', value: 'Drilling and Supply of Materials' }
+    ]
+  },
   /*{
     id: 'op2',
     title: 'Another Deep Well Drilling Construction in Mariveles, Bataan',
@@ -388,7 +603,7 @@ export const OngoingProjects: React.FC<OngoingProjectsProps> = ({ onBackToHome, 
             <Activity className="w-7 h-7 text-emerald-400 animate-pulse shrink-0" />
             <div>
               <span className="text-xs uppercase font-extrabold text-slate-400 block tracking-wider mb-0.5">System Status</span>
-              <span className="text-sm sm:text-base text-white font-black tracking-tight">2 Contracts Active</span>
+              <span className="text-sm sm:text-base text-white font-black tracking-tight">7 Contracts Active</span>
             </div>
           </div>
         </div>

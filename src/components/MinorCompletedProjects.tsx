@@ -59,7 +59,7 @@ export const MINOR_PROJECTS_DATA: MinorProject[] = [
       
     ],
     specs: [
-      { label: 'Equipment', value: 'Rotary Rig' },
+      { label: 'Equipment', value: 'Crawler Type - Rotary Drilling Machine' },
     ]
   },
   {
@@ -82,7 +82,7 @@ export const MINOR_PROJECTS_DATA: MinorProject[] = [
       
     ],
     specs: [
-      { label: 'Equipment', value: 'Percussion Rig' },
+      { label: 'Equipment', value: 'Percussion Drilling Machine' },
 
     ]
   },
@@ -104,7 +104,7 @@ export const MINOR_PROJECTS_DATA: MinorProject[] = [
       
     ],
     specs: [
-      { label: 'Equipment', value: 'Rotary Rig' },
+      { label: 'Equipment', value: 'Crawler Type - Rotary Drilling Machine' },
     ]
   },
   {
@@ -117,12 +117,13 @@ export const MINOR_PROJECTS_DATA: MinorProject[] = [
     description: '',
     images: [
       '/images/Capijana Village.mp4',
+      '/images/MinorProj/capijana1.jpeg'
     ],
     keyDetails: [
       
     ],
     specs: [
-      { label: 'Equipment', value: 'Percussion Rig' },
+      { label: 'Equipment', value: 'Percussion Drilling Machine' },
     ]
   },
   {
@@ -209,7 +210,7 @@ export const MINOR_PROJECTS_DATA: MinorProject[] = [
     
     ],
     specs: [
-      { label: 'Equipment', value: 'Rotary Rig' },
+      { label: 'Equipment', value: 'Crawler Type - Rotary Drilling Machine' },
     ]
   },
   {
